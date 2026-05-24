@@ -1,0 +1,16 @@
+# Entornos virtuales locales
+venv/
+env/
+.venv/
+
+# Variables de entorno locales (con claves privadas de API)
+.env
+
+# Caché de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Historial de Streamlit
+.streamlit/runtime/
